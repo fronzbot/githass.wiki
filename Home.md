@@ -1,10 +1,10 @@
 # githass
 ## Home Assistant Configuration
 Currently running on 1st gen RaspberryPi (OS: Raspbian Jessie Lite)
-
 [Click to View Setup](https://github.com/fronzbot/githass/wiki/Home-Assistant-Web-View)
 
 ###Components Used:
+[Detailed Description](https://github.com/fronzbot/githass/wiki/Setup-Description)
 - Forecast.io for weather
 - NMAP Device Tracking
 - Ecobee3 Thermostat + 1 Remote Sensor
