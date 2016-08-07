@@ -2,6 +2,8 @@
 ## Home Assistant Configuration
 Currently running on 1st gen RaspberryPi (OS: Raspbian Jessie Lite)
 
+[Click to View Setup](https://github.com/fronzbot/githass/wiki/Home-Assistant-Web-View)
+
 ###Components Used:
 - Forecast.io for weather
 - NMAP Device Tracking
