@@ -24,7 +24,7 @@ Currently running on 1st gen RaspberryPi (OS: Raspbian Jessie Lite)
   * This implies either a custom zigbee implementation to control lights or a local-only zigbee hub like Phillips Hue.  The downside being that I'd ALSO need to get a zwave radio to interface with future zwave components.  Another option would be to root the wink hub to force local-only control.
   
 ###Future Improvements:
-- Automation override switches
+- ~~Automation override switches~~ (added 8/21/2016)
 - Rapberry pi status monitoring
 - Integrate Alexa (I have an Echo, it just doesn't talk to HA yet)
 - Selectable scenes
